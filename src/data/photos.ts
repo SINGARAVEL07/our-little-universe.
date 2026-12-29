@@ -78,19 +78,6 @@ export const PHOTOS: PhotoItem[] = [
     "placeholderTone": "lavender"
   },
   {
-    "id": "story-03",
-    "src": "./photos/WhatsApp%20Image%202026-12-29%20at%2011.34.23%20PM%20(1).jpeg",
-    "title": "Memory #03",
-    "caption": "A little moment saved inside our memory garden.",
-    "date": "Our Little Universe",
-    "category": "silly-photographs",
-    "story": "A snapshot from our journey together — one more reason to smile.",
-    "personalNote": "A chapter from our story.",
-    "featured": true,
-    "aspect": "portrait",
-    "placeholderTone": "butter"
-  },
-  {
     "id": "story-04",
     "src": "./photos/WhatsApp%20Image%202026-12-29%20at%2011.34.23%20PM.jpeg",
     "title": "Memory #04",

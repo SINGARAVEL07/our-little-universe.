@@ -173,7 +173,7 @@ export const STORY_MILESTONES: StoryMilestone[] = [
     story:
       'You told me I was your favourite in the office. And the very next day, I made eye contact with you for the first time inside the office.',
     handwrittenNote: 'That eye contact definitely rewound in my head all day.',
-    photoId: 'story-03',
+    photoId: 'story-04',
     illustrationTone: 'butter',
     symbol: 'sparkle',
   },
