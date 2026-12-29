@@ -167,19 +167,6 @@ export const PHOTOS: PhotoItem[] = [
     "placeholderTone": "cream"
   },
   {
-    "id": "mem-03",
-    "src": "./photos/WhatsApp%20Image%202026-12-29%20at%2011.34.29%20PM%20(2).jpeg",
-    "title": "Her Birthday #11",
-    "caption": "Celebrating Bona’s birthday together.",
-    "date": "Her Birthday",
-    "category": "special-occasions",
-    "story": "One of our favourite celebration frames from her birthday.",
-    "featured": true,
-    "aspect": "portrait",
-    "placeholderTone": "blush",
-    "personalNote": "Happy birthday always, Bona."
-  },
-  {
     "id": "mem-04",
     "src": "./photos/WhatsApp%20Image%202026-12-29%20at%2011.34.29%20PM.jpeg",
     "title": "Memory #12",
