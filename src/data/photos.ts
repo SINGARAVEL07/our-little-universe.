@@ -964,6 +964,30 @@ export const VIDEOS: VideoItem[] = [
     "caption": "A moment captured in motion.",
     "date": "Our Little Universe",
     "sizeLabel": "1MB"
+  },
+  {
+    "id": "vid-17",
+    "src": "./photos/WhatsApp%20Video%202026-12-30%20at%2012.55.06%20AM.mp4",
+    "title": "Little Clip #13",
+    "caption": "A moment captured in motion.",
+    "date": "Our Little Universe",
+    "sizeLabel": "1MB"
+  },
+  {
+    "id": "vid-18",
+    "src": "./photos/WhatsApp%20Video%202026-12-30%20at%2012.57.49%20AM.mp4",
+    "title": "Little Clip #14",
+    "caption": "A moment captured in motion.",
+    "date": "Our Little Universe",
+    "sizeLabel": "1.63MB"
+  },
+  {
+    "id": "vid-19",
+    "src": "./photos/WhatsApp%20Video%202026-12-30%20at%2012.57.49%20AM%20(1).mp4",
+    "title": "Little Clip #15",
+    "caption": "A moment captured in motion.",
+    "date": "Our Little Universe",
+    "sizeLabel": "3.78MB"
   }
 ];
 
